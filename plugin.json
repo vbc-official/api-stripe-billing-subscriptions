@@ -1,0 +1,17 @@
+{
+  "name": "api-stripe-billing-subscriptions",
+  "displayName": "Subscription Billing State Machines, Proration, and Webhook Sync (Quản lý Trạng thái Subscription Billing, Proration và Đồng bộ Webhook)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-stripe-billing-subscriptions",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Subscription Billing State Machines, Proration, and Webhook Sync | Quản lý Trạng thái Subscription Billing, Proration và Đồng bộ Webhook - Triển khai hệ thống thu phí định kỳ SaaS tin",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-stripe-billing-subscriptions (Quản lý Trạng thái Subscription Billing, Proration và Đồng bộ Webhook) to my current task",
+    "Validate inputs and checklist for api-stripe-billing-subscriptions"
+  ]
+}
